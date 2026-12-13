@@ -1,0 +1,11 @@
+{
+  "name": "ai-daily-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "每天抓取 AI 热点新闻，用 LLM 生成中文摘要日报网页，并推送到微信（零依赖）",
+  "scripts": {
+    "start": "node index.js",
+    "fetch-only": "node index.js --fetch-only"
+  }
+}
