@@ -9,7 +9,7 @@
 1. 生成一个**日报网页**（`docs/` 下）；
 2. 通过 **Server酱** 把「摘要 + 日报链接」**推送到微信**。
 
-- 运行环境：**GitHub Actions**（每天 09:00 北京时间自动跑）
+- 运行环境：**GitHub Actions**（每天 10:00 北京时间自动跑）
 - 技术方案：**Node.js，零第三方依赖**（Node 18+ 自带 `fetch`）
 
 ## 二、目录结构
@@ -73,7 +73,7 @@ node index.js                # 完整流程（会推送到微信）
    - Variables 添加 `SITE_URL`（如 `https://<用户名>.github.io/<仓库名>`）
 3. **Settings → Pages**：Source 选 `Deploy from a branch`，分支选 `main`、目录选 `/docs`。
 4. **Settings → Actions → General → Workflow permissions**：勾选 `Read and write permissions`（否则无法提交 `docs`）。
-5. 定时任务在 `.github/workflows/daily.yml`（`cron: "0 1 * * *"` = 北京时间 09:00），也可用 `workflow_dispatch` 手动触发。
+5. 定时任务在 `.github/workflows/daily.yml`（`cron: "0 2 * * *"` = 北京时间 10:00），也可用 `workflow_dispatch` 手动触发。
 
 ## 七、维护约定
 
