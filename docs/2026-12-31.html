@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 日报 · 2026-12-31</title>
+<style>
+  :root { --accent:#3b6cff; --bg:#f5f7fb; --card:#fff; --text:#1c2230; --muted:#7a8699; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+  .wrap { max-width:720px; margin:0 auto; padding:32px 18px 64px; }
+  header { text-align:center; margin-bottom:28px; }
+  header h1 { font-size:26px; letter-spacing:1px; }
+  header .date { color:var(--muted); font-size:14px; margin-top:6px; }
+  header .desc { color:var(--muted); font-size:13px; margin-top:10px; }
+  ul { list-style:none; }
+  .item { display:flex; gap:14px; background:var(--card); border-radius:14px; padding:18px; margin-bottom:14px; box-shadow:0 4px 18px rgba(28,34,48,.06); }
+  .idx { flex:0 0 32px; height:32px; width:32px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:15px; }
+  .title { font-size:17px; font-weight:600; color:var(--text); text-decoration:none; }
+  .title:hover { color:var(--accent); }
+  .summary { color:#3d4658; font-size:14px; margin-top:8px; }
+  .meta { margin-top:10px; display:flex; gap:10px; align-items:center; font-size:12px; color:var(--muted); }
+  .source { background:#eef2ff; color:var(--accent); padding:2px 8px; border-radius:999px; }
+  .heat { color:#e8590c; }
+  .readmore { margin-left:auto; color:var(--accent); text-decoration:none; font-weight:600; }
+  .readmore:hover { text-decoration:underline; }
+  footer { text-align:center; color:var(--muted); font-size:12px; margin-top:32px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>📰 AI 日报</h1>
+      <div class="date">2026-12-31</div>
+      <div class="desc">取自 Hacker News 与 AI 媒体的近 24 小时热点，由 AI 精选并摘要</div>
+    </header>
+    <ul>
+      <li class="item">
+        <div class="idx">1</div>
+        <div class="body">
+          <a class="title" href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener">通俗可视化指南：大语言模型到底如何工作</a>
+          <p class="summary">一篇面向大众的 LLM 原理解析文章在 Hacker News 获得近千热度，用直观图示拆解从 token 到生成文本的全过程，是当前最受关注的技术科普内容。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 996</span>
+            <a class="readmore" href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">2</div>
+        <div class="body">
+          <a class="title" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener">SpaceX 被曝用 Anthropic 的 AI 训练 Grok</a>
+          <p class="summary">有报道称 SpaceX 使用 Anthropic 的模型来训练 Grok，结合后续 NYT 报道中 SpaceX 与特斯拉被指秘密提取模型并因此失去 Anthropic 访问权限，引发关于模型知识产权与合规使用的激烈讨论。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 513</span>
+            <a class="readmore" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">3</div>
+        <div class="body">
+          <a class="title" href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/" target="_blank" rel="noopener">Anthropic 被指用新的追踪组件替换间谍软件 Umber Finch</a>
+          <p class="summary">研究者称 Anthropic 在 Claude 桌面端用名为 Glistening Summit 的新组件替换了此前的 Umber Finch，涉及对用户行为的监控与指纹识别，引发隐私争议。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 496</span>
+            <a class="readmore" href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">4</div>
+        <div class="body">
+          <a class="title" href="https://declauding.org/" target="_blank" rel="noopener">Claude 用户可申请导出自己的数据</a>
+          <p class="summary">Anthropic 开放了 Claude 用户数据导出请求入口，用户可获取自己的对话与账户数据，在隐私诉讼和监控质疑升温的背景下受到广泛关注。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 255</span>
+            <a class="readmore" href="https://declauding.org/" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">5</div>
+        <div class="body">
+          <a class="title" href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noopener">Anthropic Claude 桌面端遭遇隐私集体诉讼</a>
+          <p class="summary">针对 Claude Desktop 的集体诉讼指控其存在隐私问题，与近期曝光的追踪组件、明文发送聊天标题等事件相互印证，成为 AI 助手隐私合规的标志性案例。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 180</span>
+            <a class="readmore" href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">6</div>
+        <div class="body">
+          <a class="title" href="https://www.bbc.com/news/articles/c6877pgrel7jo" target="_blank" rel="noopener">Meta AI 负责人为使用侮辱性词汇道歉</a>
+          <p class="summary">Meta AI 负责人因使用歧视性词汇并将人类称为“愚蠢”而公开道歉，相关言论在社交平台广泛传播，引发对科技巨头 AI 高管价值观的批评。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 47</span>
+            <a class="readmore" href="https://www.bbc.com/news/articles/c6877pgrel7jo" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">7</div>
+        <div class="body">
+          <a class="title" href="https://thenewstack.io/no-claude-license-mitnc/" target="_blank" rel="noopener">“No Claude”许可证 10 天获 2.5 万 GitHub 星标</a>
+          <p class="summary">一个禁止使用 Claude 的开源许可证在十天内收获 2.5 万星标并持续更新，反映出开发者社区对 Anthropic 生态政策的不满情绪正在扩散。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 42</span>
+            <a class="readmore" href="https://thenewstack.io/no-claude-license-mitnc/" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li>
+      <li class="item">
+        <div class="idx">8</div>
+        <div class="body">
+          <a class="title" href="https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves" target="_blank" rel="noopener">开发者正大规模离开 Anthropic 生态</a>
+          <p class="summary">讨论指出越来越多开发者因隐私、审查和许可政策问题转向其他模型与工具，与“No Claude”许可证走红、Claude 拒绝执行数学任务等事件共同构成对 Anthropic 生态的信任危机。</p>
+          <div class="meta">
+            <span class="source">Hacker News</span>
+            <span class="heat">🔥 23</span>
+            <a class="readmore" href="https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves" target="_blank" rel="noopener">阅读原文 →</a>
+          </div>
+        </div>
+      </li></ul>
+    <footer>由 ai-daily-news 自动生成</footer>
+  </div>
+</body>
+</html>
